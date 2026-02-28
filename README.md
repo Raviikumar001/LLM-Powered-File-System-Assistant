@@ -121,4 +121,4 @@ Assignment requirements are satisfied as follows:
 - Deliverables
   - Source code and docs: included.
   - `requirements.txt`: included.
-  - `sample_data/`: included (you can add your dummy resume files there).
+  - `sample_data/`: files are included here for sample resumes
