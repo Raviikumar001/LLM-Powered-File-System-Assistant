@@ -1,0 +1,23 @@
+.venv/
+.Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.env.*
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+dist/
+build/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+*.log
+
+# Local data or scratch files
+sample_data/**/*.tmp
+tmp/
