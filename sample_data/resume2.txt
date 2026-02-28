@@ -1,0 +1,53 @@
+Ravi Kumar
+(+91) 7252805051 Socials: Github LinkedIn Email: kumarraviabhi007@gmail.com
+SUMMARY
+Software Engineer specializing in building production-grade web and mobile applications using React, Next.js,
+TypeScript. A contributor to open-source projects and passionate about scalable systems, AI-driven experiences, and
+improving performance and reliability.
+SKILLS
+Frontend: React.js, React Native, Next.js, JavaScript (ES6+), TypeScript
+Backend: Node.js, PostgreSQL
+DevOps & Tools: Docker, Git, Linux, AWS (S3)
+TECHNICAL EXPERIENCE
+Frontend Engineer (Contract) - BrandContext AI March 2025 - Present
+●
+Optimized Next.js app performance and AI interactions by implementing code-splitting, image optimization, caching, and
+streaming UI, improving LCP and reducing perceived LLM response latency.
+●
+Built and shipped Voice AI and LLM-powered features, improving end-to-end interaction latency and session reliability
+across production releases.
+●
+Built React Native mobile modules for the core product, reducing sprint delivery cycle time by 20% through reusable
+component patterns
+Engineering Intern - Fyle June 2024 - Nov 2024
+●
+Enhanced Angular components and executed API migrations across web and mobile platforms, improving performance and
+maintainability.
+●
+Reduced QA regression cycles by introducing comprehensive unit testing coverage for critical Angular components.
+Frontend Developer - InsoftLink Software Oct 2023 - Jan 2024
+●
+Migrated legacy frontend from .NET to React, improving LCP by ~40% and reducing Time to Interactive, while delivering
+secure authentication and social content features.
+PROJECTS (Contributions)
+Kestra (Open Source automation workflow) Oct 2025 - Present GitHub
+●
+Implemented multiple frontend enhancements such as scroll-memory, VS Code-style editor tabs, and UI refactors.
+Migrated Settings component to TypeScript Composition API, improving maintainability and code consistency.
+ProfileTune Preview
+●
+Built a Next.js application with advanced file upload workflows (PDF + images), persistent client-side state using
+IndexedDB, and animated AI scoring dashboards powered by Recharts and Framer Motion.
+●
+Designed a structured frontend-to-API integration layer to render dynamic section-wise scoring and actionable
+visual feedback while maintaining smooth UI responsiveness during long-running AI analysis.
+Gita AI search Preview GitHub
+●
+Built an AI-powered Q&A interface with semantic search and contextual responses using Gemini LLM.
+●
+Designed a clean user interaction flow for document ingestion and real-time query results.
+●
+Integrated containerized backend services to support scalable AI-driven search.
+EDUCATION
+Institute of Technology, Gopeshwar Aug 2019 - July 2023
+Bachelor Of Technology in Computer Science - CGPA: 7.4 Chamoli, Uttarakhand

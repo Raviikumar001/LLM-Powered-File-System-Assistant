@@ -1,0 +1,33 @@
+VIKAS GAUTAM +91 84376-07520 | vikasgautam43@gmail.com | Github | Upwork
+SUMMARY
+Full-stack developer with strong experience in data analytics and automation. Builds robust, real-time systems
+using Web Technologies, and develops Power BI dashboards, ETL pipelines, and data workflows that transform
+complex data into actionable insights.
+WORK EXPERIENCE
+Freelance Developer — Upwork.com (2015 – Present)
+My Virtual Business Unit, USA — Data Analyst Jun 2015 – Oct 2025
+• Designed interactive Power BI dashboards using PowerQuery M, and DAX, integrating data.
+• Automated manual Excel processes using VBA, increasing reporting efficiency and accuracy.
+• Developed and maintained ETL pipelines to transform millions of rows.
+• Collaborated with U.S.-based teams to build internal Data Models or financial analysis.
+KTR Lighting, USA — Data Engineer May 2017 – Dec 2021
+• Built and maintained over 50 production-grade web scrapers for competitor, and product data aggregation.
+• Developed a web dashboard for monitoring scraper health, performance metrics, and logs in real time.
+• Designed ETL workflows to normalize and merge structured/unstructured data into analytics-ready formats.
+• Implemented automation pipelines to load data into SAP backend.
+• Worked closely with business teams to define KPIs and improve data accessibility across departments.
+PROJECTS
+Blazedrop — Peer-to-Peer File Sharing
+• Built a decentralized file sharing app using WebRTC and VanillaJS, enabling direct P2P transfers without servers.
+• Designed a mesh-based discovery and routing system with chunked file sharing and IndexedDB caching.
+Autochess — Automated YouTube Chess Video Highlights
+• Developed a pipeline to auto-generate chess highlights with synced narration using Python, FFmpeg, Piper-lib.
+• Used Flask and WebSockets for communication between modules, automating move detection, and rendering.
+Alerty — Price Drop Alert Web Extension
+• Created a Chrome Extension that tracks Amazon and Flipkart for price changes, and availability in real time.
+• Added a notification and scheduling system to alert users instantly on price drops through background jobs.
+Monkey-Lang — Language Interpreter in Clojure
+• Built a programming language interpreter with lexer, parser, evaluator, and tail-call optimization for recursion.
+• Added a REPL and closure-based runtime, enabling interactive expression testing with lexical scoping.
+EDUCATION
+Bachelor of Commerce, MOOCs: Nodejs, Python, Data Visualization
